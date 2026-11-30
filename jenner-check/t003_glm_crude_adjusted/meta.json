@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_glm_crude_adjusted",
+  "source_file": "Group24_Final Project SAS Editor File.sas",
+  "source_blob_sha": "c439693222f5530eac6e885ea5a1613abbb373c5",
+  "source_commit": "30fd8a70b033ef6f473af0b03ca7e08ba919579b",
+  "notes": "Part IV crude and adjusted PROC GLM for LDL by smoking level, on a 70-row stand-in for the merged NHANES Project dataset; analysis statements unchanged."
+}

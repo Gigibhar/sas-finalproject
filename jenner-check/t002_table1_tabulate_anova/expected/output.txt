@@ -1,0 +1,196 @@
+                                                   The Jenner System               08:23 Monday, November 30, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                           RIAGENDR    Frequency    Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           Male               31     48.44           31        48.44
+                           Female             33     51.56           64       100.00
+
+                                                                     Cumulative    Cumulative
+                        Smoking_Level      Frequency    Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        Light Smoker              30     46.88           30        46.88
+                        Moderate Smoker            7     10.94           37        57.81
+                        Heavy Smoker              27     42.19           64       100.00
+
+                                                                        Cumulative    Cumulative
+                    Elevated_LDL              Frequency    Percent     Frequency      Percent
+                    -------------------------------------------------------------------------------
+                    Not Elevated LDL Level           31     48.44           31        48.44
+                    Elevated LDL Level               33     51.56           64       100.00
+
+                                                   The Jenner System               08:23 Monday, November 30, 2026     2
+
+                    --------------------------------------------------------------------------------
+                    |                            |        |             Smoking_Level              |
+                    |                            |        |----------------------------------------|
+                    |                            |        |              | Moderate |              |
+                    |                            |  All   | Light Smoker |  Smoker  | Heavy Smoker |
+                    |----------------------------+--------+--------------+----------+--------------|
+                    |N       |RIAGENDR |         |        |              |          |              |
+                    |        |---------+---------|        |              |          |              |
+                    |        |All      |         |   64.00|         30.00|      7.00|         27.00|
+                    |        |         |         |  100.00|         46.88|     10.94|         42.19|
+                    |        |---------+---------+--------+--------------+----------+--------------|
+                    |        |Male     |         |   31.00|         16.00|      3.00|         12.00|
+                    |        |         |         |  100.00|         51.61|      9.68|         38.71|
+                    |        |---------+---------+--------+--------------+----------+--------------|
+                    |        |Female   |         |   33.00|         14.00|      4.00|         15.00|
+                    |        |         |         |  100.00|         42.42|     12.12|         45.45|
+                    |        |---------+---------+--------+--------------+----------+--------------|
+                    |        |All      |RIDAGEYR |   47.48|         51.10|     39.71|         45.48|
+                    |        |         |---------+--------+--------------+----------+--------------|
+                    |        |         |RIDAGEYR |   18.50|         19.41|     18.47|         17.19|
+                    |        |         |---------+--------+--------------+----------+--------------|
+                    |        |         |BMXBMI   |   28.21|         29.43|     28.17|         26.86|
+                    |        |         |---------+--------+--------------+----------+--------------|
+                    |        |         |BMXBMI   |    6.97|          8.27|      4.29|          5.80|
+                    --------------------------------------------------------------------------------
+
+
+                                                   The Jenner System               08:23 Monday, November 30, 2026     3
+
+                                                   The FREQ Procedure
+
+                                           Table of RIAGENDR by Elevated_LDL
+
+                                          RIAGENDR     Elevated_LDL
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |Elevated|Not Elev|  Total
+                                                   | LDL Lev|ated LDL|
+                                                   |el      | Level  |
+                                          ---------+--------+--------+
+                                          Female   |     15 |     18 |     33
+                                                   |  23.44 |  28.13 |  51.56
+                                                   |  45.45 |  54.55 |
+                                                   |  45.45 |  58.06 |
+                                          ---------+--------+--------+
+                                          Male     |     18 |     13 |     31
+                                                   |  28.13 |  20.31 |  48.44
+                                                   |  58.06 |  41.94 |
+                                                   |  54.55 |  41.94 |
+                                          ---------+--------+--------+
+                                          Total          33       31       64
+                                                      51.56    48.44   100.00
+
+                                    Statistics for Table of RIAGENDR by Elevated_LDL
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     1      1.0177    0.3131
+                                 Likelihood Ratio Chi-Square    1      1.0206    0.3124
+                                 Continuity Adj. Chi-Square     1      0.5754    0.4481
+                                 Mantel-Haenszel Chi-Square     1      1.0018    0.3169
+                                 Phi Coefficient                      -0.1261
+                                 Contingency Coefficient               0.1251
+                                 Cramer's V                           -0.1261
+
+                                 Fisher's Exact Test
+                                 ----------------------------------
+                                 Cell (1,1) Frequency (F)                           15
+                                 Left-sided Pr <= F                             0.2242
+                                 Right-sided Pr >= F                            0.8961
+
+                                 Table Probability (P)                          0.1204
+                                 Two-sided Pr <= P                              0.3310
+
+                                    Statistics for Table of RIAGENDR by Elevated_LDL
+
+                                 Statistic                              Value       ASE
+                                 ------------------------------------------------------
+                                 Gamma                                -0.2486    0.2368
+                                 Kendall's Tau-b                      -0.1261    0.1240
+                                 Stuart's Tau-c                       -0.1260    0.1239
+                                 Somers' D C|R                        -0.1261    0.1240
+                                 Somers' D R|C                        -0.1261    0.1240
+                                 Pearson Correlation                  -0.1261    0.1240
+                                 Spearman Correlation                 -0.1261    0.1240
+                                 Lambda Asymmetric C|R                 0.0968    0.1761
+                                 Lambda Asymmetric R|C                 0.0968    0.1761
+                                 Lambda Symmetric                      0.0968    0.1529
+                                 Uncertainty Coefficient C|R           0.0115    0.0227
+                                 Uncertainty Coefficient R|C           0.0115    0.0227
+                                 Uncertainty Coefficient Symmetric     0.0115    0.0227
+
+
+                                             Odds Ratio and Relative Risks
+
+                          Statistic                           Value     95% Confidence Limits
+                          -------------------------------------------------------------------
+                          Odds Ratio                         0.6019       0.2238       1.6184
+                          Relative Risk (Column 1)           0.7828       0.4850       1.2635
+                          Relative Risk (Column 2)           1.3007       0.7746       2.1840
+
+                                                    Sample Size = 64
+
+
+                                                   The Jenner System               08:23 Monday, November 30, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                      
+
+                           Class            Levels  Values                                   
+                           -------------  --------  -----------------------------------------
+                           Smoking_Level         3  Heavy Smoker Light Smoker Moderate Smoker
+
+                                         Number of Observations Read        64
+                                         Number of Observations Used        64
+
+                                              Dependent Variable: RIDAGEYR
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Smoking_Level            2        923.1151        461.5575       1.36     0.2634
+                    Error                   61      20646.8693        338.4733
+                    Corrected Total         63      21569.9844
+
+                                   R-Square: 0.0428  Root MSE: 18.3976  Mean: 47.4844
+
+
+                                   Level of                --------RIDAGEYR---------
+                                   Smoking_Level         N         Mean      Std Dev
+
+                                   Heavy Smoker         27      45.4815      17.1853
+                                   Light Smoker         30      51.1000      19.4056
+                                   Moderate Smoker       7      39.7143      18.4726
+
+
+
+                                                   The Jenner System               08:23 Monday, November 30, 2026     5
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information                      
+
+                           Class            Levels  Values                                   
+                           -------------  --------  -----------------------------------------
+                           Smoking_Level         3  Heavy Smoker Light Smoker Moderate Smoker
+
+                                         Number of Observations Read        64
+                                         Number of Observations Used        64
+
+                                               Dependent Variable: BMXBMI
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Smoking_Level            2         93.9236         46.9618       0.97     0.3865
+                    Error                   61       2966.8825         48.6374
+                    Corrected Total         63       3060.8061
+
+                                   R-Square: 0.0307  Root MSE: 6.9741  Mean: 28.2078
+
+
+                                   Level of                ---------BMXBMI----------
+                                   Smoking_Level         N         Mean      Std Dev
+
+                                   Heavy Smoker         27      26.8593       5.7959
+                                   Light Smoker         30      29.4300       8.2691
+                                   Moderate Smoker       7      28.1714       4.2914
+
+

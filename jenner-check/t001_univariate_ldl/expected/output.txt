@@ -1,0 +1,94 @@
+                                                   The Jenner System               08:23 Monday, November 30, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  LBDLDL
+
+                                                        Moments
+
+                            N                          64    Sum Weights                 64
+                            Mean               102.578125    Sum Observations          6565
+                            Std Deviation      29.8162652    Variance            889.009673
+                            Skewness           0.43173389    Kurtosis            0.23977257
+                            Uncorrected SS         729433    Corrected SS        56007.6094
+                            Coeff Variation    29.0668846    Std Error Mean      3.72703315
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     102.5781     Std Deviation           29.81627
+                                 Median   101.0000     Variance               889.00967
+                                 Mode      93.0000     Range                  142.00000
+                                                       Interquartile Range     35.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  27.52273    Pr > |t|    <.0001
+                                    Sign           M        32    Pr >= |M|   <.0001
+                                    Signed Rank    S      1040    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       182.0
+                                                99%            182.0
+                                                95%            161.0
+                                                90%            141.0
+                                                75% Q3         119.5
+                                                50% Median     101.0
+                                                25% Q1          84.0
+                                                10%             67.0
+                                                5%              55.0
+                                                1%              40.0
+                                                0% Min          40.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               40         4       150        23
+                                               48        54       161        57
+                                               53        11       167        38
+                                               55        59       170        48
+                                               61        46       182        27
+
+
+
+
+      Fitted Normal Distribution for LBDLDL
+
+      Parameters for Normal Distribution
+
+Parameter   Symbol    Estimate
+---------   ------    --------
+Mean        Mu        102.5781
+Std Dev     Sigma     29.81627
+
+      Goodness-of-Fit Tests for Normal Distribution
+
+Test                         Statistic   p Value             
+------------------  ----    ----------   -----------   ------
+Kolmogorov-Smirnov  D       0.07168163   Pr > D        >0.150
+Cramer-von Mises    W-Sq    0.05560724   Pr > W-Sq     >0.250
+Anderson-Darling    A-Sq    0.34216332   Pr > A-Sq     >0.250
+
+      Quantiles for Normal Distribution
+
+            ------Quantile------  
+ Percent     Observed    Estimated
+     1.0     40.00000     33.21512
+     5.0     55.00000     53.53473
+    10.0     67.00000     64.36704
+    25.0     84.00000     82.46736
+    50.0    101.00000    102.57812
+    75.0    119.50000    122.68889
+    90.0    141.00000    140.78921
+    95.0    161.00000    151.62152
+    99.0    182.00000    171.94113
+

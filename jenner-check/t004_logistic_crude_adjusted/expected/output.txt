@@ -1,0 +1,178 @@
+                                          Smoking Level vs. Elevated LDL Level     08:23 Monday, November 30, 2026     1
+                                                      Crude Model
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.PROJECT    
+                                      Response Variable          Elevated_LDL    
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        64
+                                         Number of Observations Used        64
+
+                                                   Response Profile                   
+                                Probability modeled is Elevated_LDL='Elevated LDL Level'
+
+                                Ordered Value  Elevated_LDL            Total Frequency
+                                -------------  ----------------------  ---------------
+                                            1  Elevated LDL Level                   33
+                                            2  Not Elevated LDL Level               31
+
+                                                Class Level Information                 
+
+                                                                       Design Variables
+                               Class          Value                                     
+                               -------------  ----------------------  --------  --------
+                               Smoking_Level  Heavy Smoker                   1         0
+                                              Light Smoker                   0         0
+                                              Moderate Smoker                0         1
+                               Elevated_LDL   Elevated LDL Level             1          
+                                              Not Elevated LDL Level         0          
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                90.660                    92.209
+                                  SC                 92.819                    98.686
+                                  -2 Log L           88.660                    86.209
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      2.4515         2      0.2935
+                                   Score                 2.4309         2      0.2966
+                                   Wald                  2.3953         2      0.3019
+
+                                               Type 3 Analysis of Effects             
+
+                                  Effect               DF  Wald Chi-Square  Pr > ChiSq
+                                  -------------  --------  ---------------  ----------
+                                  Smoking_Level         2           2.3953      0.3019
+
+                                       Analysis of Maximum Likelihood Estimates                            
+
+            Parameter                             DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+            -------------  ---------------  --------  --------  --------------  ---------------  ----------
+            Intercept                              1   -0.2683          0.3684           0.5301      0.4665
+            Smoking_Level  Heavy Smoker            1    0.7989          0.5427           2.1666      0.1410
+            Smoking_Level  Moderate Smoker         1   -0.0194          0.8480           0.0005      0.9817
+
+                                                 Odds Ratio Estimates                                   
+
+                                                                              95% Wald Confidence Limits
+               Effect                                         Point Estimate                            
+               ---------------------------------------------  --------------  ------------  ------------
+               Smoking_Level Heavy Smoker vs Light Smoker              2.223         0.767         6.441
+               Smoking_Level Moderate Smoker vs Light Smoker           0.981         0.186         5.169
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      40.0  Somers' D     0.194
+                             Percent Discordant      20.6  Gamma         0.319
+                             Percent Tied            39.4  Tau-a         0.098
+                             Pairs                   1023  c             0.597
+
+
+                                          Smoking Level vs. Elevated LDL Level     08:23 Monday, November 30, 2026     2
+                                                     Adjusted Model
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.PROJECT    
+                                      Response Variable          Elevated_LDL    
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        64
+                                         Number of Observations Used        64
+
+                                                   Response Profile                   
+                                Probability modeled is Elevated_LDL='Elevated LDL Level'
+
+                                Ordered Value  Elevated_LDL            Total Frequency
+                                -------------  ----------------------  ---------------
+                                            1  Elevated LDL Level                   33
+                                            2  Not Elevated LDL Level               31
+
+                                                Class Level Information                 
+
+                                                                       Design Variables
+                               Class          Value                                     
+                               -------------  ----------------------  --------  --------
+                               Smoking_Level  Heavy Smoker                   1         0
+                                              Light Smoker                   0         0
+                                              Moderate Smoker                0         1
+                               Elevated_LDL   Elevated LDL Level             1          
+                                              Not Elevated LDL Level         0          
+                               RIAGENDR       Female                         1          
+                                              Male                           0          
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                90.660                    95.384
+                                  SC                 92.819                   108.337
+                                  -2 Log L           88.660                    83.384
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      5.2762         5      0.3831
+                                   Score                 5.0692         5      0.4075
+                                   Wald                  4.6963         5      0.4541
+
+                                               Type 3 Analysis of Effects             
+
+                                  Effect               DF  Wald Chi-Square  Pr > ChiSq
+                                  -------------  --------  ---------------  ----------
+                                  Smoking_Level         2           3.3808      0.1844
+                                  RIDAGEYR              1           0.5489      0.4588
+                                  RIAGENDR              1           1.4831      0.2233
+                                  BMXBMI                1           1.0107      0.3147
+
+                                       Analysis of Maximum Likelihood Estimates                            
+
+            Parameter                             DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+            -------------  ---------------  --------  --------  --------------  ---------------  ----------
+            Intercept                              1   -1.6760          1.4543           1.3282      0.2491
+            Smoking_Level  Heavy Smoker            1    1.0640          0.5905           3.2473      0.0715
+            Smoking_Level  Moderate Smoker         1    0.2245          0.8846           0.0644      0.7997
+            RIDAGEYR                               1    0.0107          0.0145           0.5489      0.4588
+            RIAGENDR       Female                  1   -0.6482          0.5323           1.4831      0.2233
+            BMXBMI                                 1    0.0391          0.0389           1.0107      0.3147
+
+                                                 Odds Ratio Estimates                                   
+
+                                                                              95% Wald Confidence Limits
+               Effect                                         Point Estimate                            
+               ---------------------------------------------  --------------  ------------  ------------
+               Smoking_Level Heavy Smoker vs Light Smoker              2.898         0.911         9.220
+               Smoking_Level Moderate Smoker vs Light Smoker           1.252         0.221         7.088
+               RIDAGEYR                                                1.011         0.982         1.040
+               RIAGENDR Female vs Male                                 0.523         0.184         1.484
+               BMXBMI                                                  1.040         0.964         1.122
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      69.8  Somers' D     0.396
+                             Percent Discordant      30.2  Gamma         0.396
+                             Percent Tied             0.0  Tau-a         0.201
+                             Pairs                   1023  c             0.698
+
