@@ -1,0 +1,103 @@
+                                        Smoking Level vs. LDL Cholesterol Level                                        1
+                                                                                   08:22 Monday, November 30, 2026
+                                                      Crude Model
+
+                                                   The GLM Procedure
+                                                Class Level Information                      
+
+                           Class            Levels  Values                                   
+                           -------------  --------  -----------------------------------------
+                           Smoking_Level         3  Heavy Smoker Moderate Smoker Light Smoker
+
+                                         Number of Observations Read        64
+                                         Number of Observations Used        64
+
+                                                   The GLM Procedure
+                                               Dependent Variable: LBDLDL                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      2349.26705   1174.63352      1.34    0.2706
+                       Error                  61     53658.34233    879.64496                    
+                       Corrected Total        63     56007.60938                                 
+
+                                       R-Square  Coeff Var  Root MSE  LBDLDL Mean
+                                       --------  ---------  --------  -----------
+                                       0.041945   28.91339  29.65881     102.5781
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         Smoking_Level         2  2349.267047  1174.633523      1.34    0.2706
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         Smoking_Level         2  2349.267047  1174.633523      1.34    0.2706
+
+                                                  Parameter Estimates                                                 
+
+ Parameter                           Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits              
+ -----------------------------  -------------  --------------  --------  --------  ---------------------  ------------
+ Intercept                      98.63333333 B      5.41493292     18.22    <.0001            87.80550575  109.46116091
+ Smoking_Level Heavy Smoker     10.77407407 B      7.86771513      1.37    0.1759            -4.95839466   26.50654281
+ Smoking_Level Moderate Smoker  -5.49047619 B     12.44929973     -0.44    0.6608           -30.38438954   19.40343716
+ Smoking_Level Light Smoker      0.00000000 B               .         .         .                                     
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                        Smoking Level vs. LDL Cholesterol Level                                        2
+                                                                                   08:22 Monday, November 30, 2026
+                                                     Adjusted Model
+
+                                                   The GLM Procedure
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            RIAGENDR         2  Female Male
+
+                                         Number of Observations Read        64
+                                         Number of Observations Used        64
+
+                                                   The GLM Procedure
+                                               Dependent Variable: LBDLDL                        
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   4      1888.78647    472.19662      0.51    0.7251
+                       Error                  59     54118.82291    917.26818                    
+                       Corrected Total        63     56007.60938                                 
+
+                                       R-Square  Coeff Var  Root MSE  LBDLDL Mean
+                                       --------  ---------  --------  -----------
+                                       0.033724   29.52524  30.28644     102.5781
+
+                         Source               DF    Type I SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         Smoking_Level         1  1611.838009  1611.838009      1.76    0.1901
+                         RIDAGEYR              1   240.406389   240.406389      0.26    0.6106
+                         RIAGENDR              1    18.650584    18.650584      0.02    0.8871
+                         BMXBMI                1    17.891484    17.891484      0.02    0.8894
+
+                         Source               DF  Type III SS  Mean Square   F Value    Pr > F
+                         -------------  --------  -----------  -----------  --------  --------
+                         Smoking_Level         1  1657.394766  1657.394766      1.81    0.1840
+                         RIDAGEYR              1   235.276681   235.276681      0.26    0.6144
+                         RIAGENDR              1    16.762864    16.762864      0.02    0.8929
+                         BMXBMI                1    17.891484    17.891484      0.02    0.8894
+
+                                                  Parameter Estimates                                          
+
+        Parameter             Estimate  Standard Error   t Value  Pr > |t|  95% Confidence Limits              
+        ---------------  -------------  --------------  --------  --------  ---------------------  ------------
+        Intercept        94.97430210 B     20.71851865      4.58    <.0001            53.51664204  136.43196215
+        Smoking_Level     5.57247910        4.14556407      1.34    0.1840            -2.72277545   13.86773364
+        RIDAGEYR          0.10569354        0.20869265      0.51    0.6144            -0.31189949    0.52328656
+        RIAGENDR Female  -1.02915463 B      7.61297990     -0.14    0.8929           -16.26269222   14.20438296
+        RIAGENDR Male     0.00000000 B               .         .         .                                     
+        BMXBMI           -0.07783588        0.55732023     -0.14    0.8894            -1.19303108    1.03735933
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
