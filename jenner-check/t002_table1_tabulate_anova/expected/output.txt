@@ -1,4 +1,4 @@
-                                                   The Jenner System               08:22 Monday, November 30, 2026     1
+                                                   The Jenner System               08:23 Monday, November 30, 2026     1
 
                                                    The FREQ Procedure
 
@@ -21,7 +21,7 @@
                     Not Elevated LDL Level           31     48.44           31        48.44
                     Elevated LDL Level               33     51.56           64       100.00
 
-                                                   The Jenner System               08:22 Monday, November 30, 2026     2
+                                                   The Jenner System               08:23 Monday, November 30, 2026     2
 
                     --------------------------------------------------------------------------------
                     |                            |        |             Smoking_Level              |
@@ -50,7 +50,7 @@
                     --------------------------------------------------------------------------------
 
 
-                                                   The Jenner System               08:22 Monday, November 30, 2026     3
+                                                   The Jenner System               08:23 Monday, November 30, 2026     3
 
                                                    The FREQ Procedure
 
@@ -129,7 +129,7 @@
                                                     Sample Size = 64
 
 
-                                                   The Jenner System               08:22 Monday, November 30, 2026     4
+                                                   The Jenner System               08:23 Monday, November 30, 2026     4
 
 
                                                   The ANOVA Procedure
@@ -162,7 +162,7 @@
 
 
 
-                                                   The Jenner System               08:22 Monday, November 30, 2026     5
+                                                   The Jenner System               08:23 Monday, November 30, 2026     5
 
 
                                                   The ANOVA Procedure

@@ -1,4 +1,4 @@
-                                          Smoking Level vs. Elevated LDL Level     08:22 Monday, November 30, 2026     1
+                                          Smoking Level vs. Elevated LDL Level     08:23 Monday, November 30, 2026     1
                                                       Crude Model
 
                                                  The LOGISTIC Procedure
@@ -82,7 +82,7 @@
                              Pairs                   1023  c             0.597
 
 
-                                          Smoking Level vs. Elevated LDL Level     08:22 Monday, November 30, 2026     2
+                                          Smoking Level vs. Elevated LDL Level     08:23 Monday, November 30, 2026     2
                                                      Adjusted Model
 
                                                  The LOGISTIC Procedure

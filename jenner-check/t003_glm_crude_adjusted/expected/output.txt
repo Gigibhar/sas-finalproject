@@ -1,5 +1,5 @@
                                         Smoking Level vs. LDL Cholesterol Level                                        1
-                                                                                   08:22 Monday, November 30, 2026
+                                                                                   08:23 Monday, November 30, 2026
                                                       Crude Model
 
                                                    The GLM Procedure
@@ -47,7 +47,7 @@
 
 
                                         Smoking Level vs. LDL Cholesterol Level                                        2
-                                                                                   08:22 Monday, November 30, 2026
+                                                                                   08:23 Monday, November 30, 2026
                                                      Adjusted Model
 
                                                    The GLM Procedure

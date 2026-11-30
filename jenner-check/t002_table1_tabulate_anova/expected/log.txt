@@ -2,28 +2,29 @@
 2          options obs=100;
 NOTE: Option OBS changed to 100.
 3
-4          /* formats Elevated_LDLf, Smoking_Levelf and RIAGENDRf, defined up front so the data step can use them */
-5          proc format;
-6          value  Elevated_LDLf 0 = "Not Elevated LDL Level"
-7                               1 = "Elevated LDL Level";
-8          value Smoking_Levelf 0 = "Light Smoker"
-9                               1 = "Moderate Smoker"
-10                              2 = "Heavy Smoker";
-11         value    RIAGENDRf   1 = "Male"
-12                              2 = "Female";
-13         run;
+4          /* stand-in setup: the formats and a small dataset shaped like the merged NHANES "Project" data */
+5          /* formats Elevated_LDLf, Smoking_Levelf and RIAGENDRf, defined up front so the data step can use them */
+6          proc format;
+7          value  Elevated_LDLf 0 = "Not Elevated LDL Level"
+8                               1 = "Elevated LDL Level";
+9          value Smoking_Levelf 0 = "Light Smoker"
+10                              1 = "Moderate Smoker"
+11                              2 = "Heavy Smoker";
+12         value    RIAGENDRf   1 = "Male"
+13                              2 = "Female";
+14         run;
 NOTE: PROC FORMAT library=WORK
 
 NOTE: FORMAT Elevated_LDLf defined (2 ranges).
 NOTE: FORMAT Smoking_Levelf defined (3 ranges).
 NOTE: FORMAT RIAGENDRf defined (2 ranges).
-14
-15         /* small stand-in for the merged NHANES dataset "Project" (same columns as the merge step produces) */
-16         data Project;
-17         input SEQN RIDAGEYR RIAGENDR SMD650 LBDLDL BMXBMI;
-18         datalines;
-89         ;
-90         run;
+15
+16         /* small stand-in for the merged NHANES dataset "Project" (same columns as the merge step produces) */
+17         data Project;
+18         input SEQN RIDAGEYR RIAGENDR SMD650 LBDLDL BMXBMI;
+19         datalines;
+90         ;
+91         run;
 NOTE: DATA WORK.PROJECT
 
 NOTE: Processing inline DATALINES (70 lines)
@@ -32,15 +33,15 @@ NOTE: The data set WORK.PROJECT has 70 observations and 6 variables.
 NOTE: DATA elapsed:
   wall  0.00 seconds
   cpu   0.00 seconds
-91
-92         data Project; set Project;
-93         keep RIDAGEYR RIAGENDR SMD650 LBDLDL BMXBMI SEQN;
-94         if RIAGENDR = . then delete;
-95         if RIDAGEYR < 21 or RIDAGEYR > 79 then delete;
-96         if LBDLDL = . then delete;
-97         if SMD650 in (777 999 .) then delete;
-98         if BMXBMI = . then delete;
-99         run;
+92
+93         data Project; set Project;
+94         keep RIDAGEYR RIAGENDR SMD650 LBDLDL BMXBMI SEQN;
+95         if RIAGENDR = . then delete;
+96         if RIDAGEYR < 21 or RIDAGEYR > 79 then delete;
+97         if LBDLDL = . then delete;
+98         if SMD650 in (777 999 .) then delete;
+99         if BMXBMI = . then delete;
+100        run;
 NOTE: DATA WORK.PROJECT
 
 
@@ -49,15 +50,15 @@ NOTE: The data set WORK.PROJECT has 64 observations and 6 variables.
 NOTE: DATA elapsed:
   wall  0.00 seconds
   cpu   0.00 seconds
-100
-101        data Project; set Project;
-102        if LBDLDL < 100 then Elevated_LDL = 0;
-103        if LBDLDL >= 100 then Elevated_LDL = 1;
-104        if SMD650 <= 10 then Smoking_Level = 0;
-105        if 11 <= SMD650 <= 19 then Smoking_Level = 1;
-106        if SMD650 >= 20 then Smoking_Level = 2;
-107        format Elevated_LDL Elevated_LDLf. Smoking_Level Smoking_Levelf. RIAGENDR RIAGENDRf.;
-108        run;
+101
+102        data Project; set Project;
+103        if LBDLDL < 100 then Elevated_LDL = 0;
+104        if LBDLDL >= 100 then Elevated_LDL = 1;
+105        if SMD650 <= 10 then Smoking_Level = 0;
+106        if 11 <= SMD650 <= 19 then Smoking_Level = 1;
+107        if SMD650 >= 20 then Smoking_Level = 2;
+108        format Elevated_LDL Elevated_LDLf. Smoking_Level Smoking_Levelf. RIAGENDR RIAGENDRf.;
+109        run;
 NOTE: DATA WORK.PROJECT
 
 
@@ -66,39 +67,39 @@ NOTE: The data set WORK.PROJECT has 64 observations and 8 variables.
 NOTE: DATA elapsed:
   wall  0.00 seconds
   cpu   0.00 seconds
-109
-110        proc freq data = Project;
-111        table RIAGENDR Smoking_Level Elevated_LDL;
-112        run;
+110
+111        proc freq data = Project;
+112        table RIAGENDR Smoking_Level Elevated_LDL;
+113        run;
 NOTE: PROC FREQ
 NOTE: PROC FREQ statement used.
-113
-114        proc tabulate data = Project;
-115        class RIAGENDR Smoking_Level Elevated_LDL;
-116        var RIDAGEYR BMXBMI;
-117        table N RowPctN RIAGENDR*(N RowPctN) RIDAGEYR*(mean std) BMXBMI*(mean std), all Smoking_Level;
-118        run;
+114
+115        proc tabulate data = Project;
+116        class RIAGENDR Smoking_Level Elevated_LDL;
+117        var RIDAGEYR BMXBMI;
+118        table N RowPctN RIAGENDR*(N RowPctN) RIDAGEYR*(mean std) BMXBMI*(mean std), all Smoking_Level;
+119        run;
 NOTE: PROC TABULATE
-119
-120        proc freq data = Project order = data;
-121        table RIAGENDR*Elevated_LDL/measures chisq;
-122        run;
+120
+121        proc freq data = Project order = data;
+122        table RIAGENDR*Elevated_LDL/measures chisq;
+123        run;
 NOTE: PROC FREQ
 NOTE: PROC FREQ statement used.
-123
-124        proc anova data = Project;
-125        class Smoking_Level;
-126        model RIDAGEYR = Smoking_Level;
-127        means Smoking_Level;
-128        run;
-129
-130        proc anova data = Project;
+124
+125        proc anova data = Project;
+126        class Smoking_Level;
+127        model RIDAGEYR = Smoking_Level;
+128        means Smoking_Level;
+129        run;
+130
+131        proc anova data = Project;
 NOTE: PROC ANOVA data=WORK.PROJECT
 
-131        class Smoking_Level;
-132        model BMXBMI = Smoking_Level;
-133        means Smoking_Level;
-134        run;
+132        class Smoking_Level;
+133        model BMXBMI = Smoking_Level;
+134        means Smoking_Level;
+135        run;
 NOTE: PROC ANOVA data=WORK.PROJECT
 
 NOTE: ODS plot written: ./ods_output/anova_boxplot.svg
